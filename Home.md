@@ -1,1 +1,1 @@
-Welcome to the castor wiki!
+This is the Castor wiki, which contains general information not tied to a specific library version. Documentation for individual versions is included with the project in the `docs` directory.
